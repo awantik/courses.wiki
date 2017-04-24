@@ -1,22 +1,39 @@
 ### Day 1 - Strings & Collections
-• Concatenation
-• Immutability
-• String pool
-• Important String methods
-• Method chaining
-• Mutability & Chaining
-• Important StringBuilder Methods
-• Understanding String equality
+##### Strings
+* Concatenation
+* Immutability
+* String pool
+* Important String methods
+* Method chaining
+* Mutability & Chaining
+* Important StringBuilder Methods
+* Understanding String equality
 * Understanding equals() & hashcode()
-* Understanding Collections
-• Maps
-• Sets
-• Lists
-• Streams & Aggregate operations
+##### Collections
+* Maps
+* Sets
+* Lists
+* Streams & Aggregate operations
 
-### Day 2
+### Day 2 - Java 8
+* Functional Interfaces
+* Method References
+* Optional Class
+* Generics
+* Lambda
+* Streams
+* Filters
+* Parallel Streams
 
 ### Day 3
+* Date Time API
+* Threads
+* Executors
+* ExecutorService
+* Tasks & Futures
+* Synchronization & Locks
+* Atomic Variables & ConcurrentMap
+* Differences in collections of Java 8
 
 ### Day 4 - Mastering Design Patterns
 ##### Creational Design Patterns
