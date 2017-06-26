@@ -1,15 +1,330 @@
-1. Rapid Introduction to Procedural Programming
-2. Data Types
-3. Collection Data Types
-4. Control Structures and Functions
-5. Modules
-6. Object-Oriented Programming
-7. File Handling
-8. Advanced Programming Techniques
-9. Debugging, Testing, and Profiling
-10. Processes and Threading
-11. Networking
-12. Database Programming
-13. Regular Expressions
-14. Introduction to Parsing & Web Scraping
-15. Web Scraping
+Chapter 1. Rapid Introduction to Procedural Programming
+
+Data Types
+
+Object References
+
+Collection Data Types
+
+Logical Operations
+
+Control Flow Statements
+
+Arithmetic Operators
+
+Input/Output
+
+Creating and Calling Functions
+
+
+
+Chapter 2. Data Types
+
+Identifiers and Keywords
+
+Integral Types
+
+Integers
+
+Booleans
+
+Floating-Point Types
+
+Floating-Point Numbers
+
+Complex Numbers
+
+Decimal Numbers
+
+Strings
+
+Comparing Strings
+
+Slicing and Striding Strings
+
+String Operators and Methods
+
+String Formatting with the str.format() Method
+
+Character Encodings
+
+
+
+Chapter 3. Collection Data Types
+
+Sequence Types
+
+Tuples
+
+Named Tuples
+
+Lists
+
+Set Types
+
+Sets
+
+Frozen Sets
+
+Mapping Types
+
+Dictionaries
+
+Default Dictionaries
+
+Ordered Dictionaries
+
+Iterating and Copying Collections
+
+Iterators and Iterable Operations and Functions
+
+Copying Collections
+
+
+
+Chapter 4. Control Structures and Functions
+
+Control Structures
+
+Conditional Branching
+
+Looping
+
+Exception Handling
+
+Catching and Raising Exceptions
+
+Custom Exceptions
+
+Custom Functions
+
+Names and Docstrings
+
+Argument and Parameter Unpacking
+
+Accessing Variables in the Global Scope
+
+Lambda Functions
+
+Assertions
+
+
+
+Chapter 5. Modules
+
+Modules and Packages
+
+Packages
+
+Custom Modules
+
+Overview of Python’s Standard Library
+
+String Handling
+
+Command-Line Programming
+
+Mathematics and Numbers
+
+Times and Dates
+
+Algorithms and Collection Data Types
+
+File Formats, Encodings, and Data Persistence
+
+File, Directory, and Process Handling
+
+Networking and Internet Programming
+
+XML
+
+Other Modules
+
+
+
+Chapter 6. Object-Oriented Programming
+
+The Object-Oriented Approach
+
+Object-Oriented Concepts and Terminology
+
+Custom Classes
+
+Attributes and Methods
+
+Inheritance and Polymorphism
+
+Using Properties to Control Attribute Access
+
+Creating Complete Fully Integrated Data Types
+
+Custom Collection Classes
+
+Creating Classes That Aggregate Collections
+
+Creating Collection Classes Using Aggregation
+
+Creating Collection Classes Using Inheritance
+
+
+
+Chapter 7. File Handling
+
+Writing and Reading Binary Data
+
+Pickles with Optional Compression
+
+Raw Binary Data with Optional Compression
+
+Writing and Parsing Text Files
+
+Writing Text
+
+Parsing Text
+
+Parsing Text Using Regular Expressions
+
+Writing and Parsing XML Files
+
+Element Trees
+
+DOM (Document Object Model)
+
+Manually Writing XML
+
+Parsing XML with SAX (Simple API for XML)
+
+Random Access Binary Files
+
+
+
+Chapter 8. Advanced Programming Techniques
+
+Further Procedural Programming
+
+Branching Using Dictionaries
+
+Generator Expressions and Functions
+
+Dynamic Code Execution and Dynamic Imports
+
+Local and Recursive Functions
+
+Function and Method Decorators
+
+Function Annotations
+
+Further Object-Oriented Programming
+
+Controlling Attribute Access
+
+Functors
+
+Context Managers
+
+Descriptors
+
+Class Decorators
+
+Abstract Base Classes
+
+Multiple Inheritance
+
+Metaclasses
+
+Functional-Style Programming
+
+Partial Function Application
+
+Coroutines
+
+
+
+Chapter 9. Debugging, Testing, and Profiling
+
+Debugging
+
+Dealing with Syntax Errors
+
+Dealing with Runtime Errors
+
+Scientific Debugging
+
+Unit Testing
+
+Profiling
+
+
+Chapter 10. Processes and Threading
+
+Using the Multiprocessing Module
+
+Using the Threading Module
+
+
+
+Chapter 11. Networking
+
+Creating a TCP Client
+
+Creating a TCP Server
+
+
+Chapter 12. Database Programming
+
+DBM Databases
+
+SQL Databases
+
+
+
+Chapter 13. Regular Expressions
+
+Python’s Regular Expression Language
+
+Characters and Character Classes
+
+Quantifiers
+
+Grouping and Capturing
+
+Assertions and Flags
+
+The Regular Expression Module
+
+
+Chapter 14. Introduction to Parsing
+
+BNF Syntax and Parsing Terminology
+
+Writing Handcrafted Parsers
+
+Simple Key–Value Data Parsing
+
+Playlist Data Parsing
+
+Parsing the Blocks Domain-Specific Language
+
+Pythonic Parsing with PyParsing
+
+A Quick Introduction to PyParsing
+
+Simple Key–Value Data Parsing
+
+Playlist Data Parsing
+
+Parsing the Blocks Domain-Specific Language
+
+Parsing First-Order Logic
+
+Lex/Yacc-Style Parsing with PLY
+
+Simple Key–Value Data Parsing
+
+Playlist Data Parsing
+
+Parsing the Blocks Domain-Specific Language
+
+Parsing First-Order Logic
+
+
