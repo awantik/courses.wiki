@@ -1,56 +1,34 @@
-Chapter 1. Rapid Introduction to Procedural Programming
-
+### Rapid Introduction to Procedural Programming
 Data Types
-
 Object References
-
 Collection Data Types
-
 Logical Operations
-
 Control Flow Statements
-
 Arithmetic Operators
-
 Input/Output
-
 Creating and Calling Functions
 
 
 
-Chapter 2. Data Types
-
+### Data Types
 Identifiers and Keywords
-
 Integral Types
-
 Integers
-
 Booleans
-
 Floating-Point Types
-
 Floating-Point Numbers
-
 Complex Numbers
-
 Decimal Numbers
-
 Strings
-
 Comparing Strings
-
 Slicing and Striding Strings
-
 String Operators and Methods
-
 String Formatting with the str.format() Method
-
 Character Encodings
 
 
 
-Chapter 3. Collection Data Types
+### Collection Data Types
 
 Sequence Types
 
@@ -82,7 +60,7 @@ Copying Collections
 
 
 
-Chapter 4. Control Structures and Functions
+### Control Structures and Functions
 
 Control Structures
 
@@ -110,7 +88,7 @@ Assertions
 
 
 
-Chapter 5. Modules
+### Modules
 
 Modules and Packages
 
@@ -142,7 +120,7 @@ Other Modules
 
 
 
-Chapter 6. Object-Oriented Programming
+### Object-Oriented Programming
 
 The Object-Oriented Approach
 
@@ -168,7 +146,7 @@ Creating Collection Classes Using Inheritance
 
 
 
-Chapter 7. File Handling
+### File Handling
 
 Writing and Reading Binary Data
 
@@ -198,7 +176,7 @@ Random Access Binary Files
 
 
 
-Chapter 8. Advanced Programming Techniques
+### Advanced Programming Techniques
 
 Further Procedural Programming
 
@@ -240,7 +218,7 @@ Coroutines
 
 
 
-Chapter 9. Debugging, Testing, and Profiling
+### Debugging, Testing, and Profiling
 
 Debugging
 
@@ -255,7 +233,7 @@ Unit Testing
 Profiling
 
 
-Chapter 10. Processes and Threading
+### Processes and Threading
 
 Using the Multiprocessing Module
 
@@ -263,14 +241,14 @@ Using the Threading Module
 
 
 
-Chapter 11. Networking
+### Networking
 
 Creating a TCP Client
 
 Creating a TCP Server
 
 
-Chapter 12. Database Programming
+### Database Programming
 
 DBM Databases
 
@@ -278,7 +256,7 @@ SQL Databases
 
 
 
-Chapter 13. Regular Expressions
+### Regular Expressions
 
 Python’s Regular Expression Language
 
@@ -293,7 +271,7 @@ Assertions and Flags
 The Regular Expression Module
 
 
-Chapter 14. Introduction to Parsing
+### Introduction to Parsing
 
 BNF Syntax and Parsing Terminology
 
