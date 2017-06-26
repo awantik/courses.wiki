@@ -1,308 +1,328 @@
 ### Rapid Introduction to Procedural Programming
-Data Types
-Object References
-Collection Data Types
-Logical Operations
-Control Flow Statements
-Arithmetic Operators
-Input/Output
-Creating and Calling Functions
+* Data Types
+
+* Object References
+
+* Collection Data Types
+
+* Logical Operations
+
+* Control Flow Statements
+
+* Arithmetic Operators
+
+* Input/Output
+
+* Creating and Calling Functions
 
 
 
 ### Data Types
-Identifiers and Keywords
-Integral Types
-Integers
-Booleans
-Floating-Point Types
-Floating-Point Numbers
-Complex Numbers
-Decimal Numbers
-Strings
-Comparing Strings
-Slicing and Striding Strings
-String Operators and Methods
-String Formatting with the str.format() Method
-Character Encodings
+* Identifiers and Keywords
+
+* Integral Types
+
+* Integers
+
+* Booleans
+
+* Floating-Point Types
+
+* Floating-Point Numbers
+
+* Complex Numbers
+
+* Decimal Numbers
+
+* Strings
+
+* Comparing Strings
+
+* Slicing and Striding Strings
+
+* String Operators and Methods
+
+* String Formatting with the str.format() Method
+
+* Character Encodings
 
 
 
 ### Collection Data Types
 
-Sequence Types
+* Sequence Types
 
-Tuples
+* Tuples
 
-Named Tuples
+* Named Tuples
 
-Lists
+* Lists
 
-Set Types
+* Set Types
 
-Sets
+* Sets
 
-Frozen Sets
+* Frozen Sets
 
-Mapping Types
+* Mapping Types
 
-Dictionaries
+* Dictionaries
 
-Default Dictionaries
+* Default Dictionaries
 
-Ordered Dictionaries
+* Ordered Dictionaries
 
-Iterating and Copying Collections
+* Iterating and Copying Collections
 
-Iterators and Iterable Operations and Functions
+* Iterators and Iterable Operations and Functions
 
-Copying Collections
+* Copying Collections
 
 
 
 ### Control Structures and Functions
 
-Control Structures
+* Control Structures
 
-Conditional Branching
+* Conditional Branching
 
-Looping
+* Looping
 
-Exception Handling
+* Exception Handling
 
-Catching and Raising Exceptions
+* Catching and Raising Exceptions
 
-Custom Exceptions
+* Custom Exceptions
 
-Custom Functions
+* Custom Functions
 
-Names and Docstrings
+* Names and Docstrings
 
-Argument and Parameter Unpacking
+* Argument and Parameter Unpacking
 
-Accessing Variables in the Global Scope
+* Accessing Variables in the Global Scope
 
-Lambda Functions
+* Lambda Functions
 
-Assertions
+* Assertions
 
 
 
 ### Modules
 
-Modules and Packages
+* Modules and Packages
 
-Packages
+* Packages
 
-Custom Modules
+* Custom Modules
 
-Overview of Python’s Standard Library
+* Overview of Python’s Standard Library
 
-String Handling
+* String Handling
 
-Command-Line Programming
+* Command-Line Programming
 
-Mathematics and Numbers
+* Mathematics and Numbers
 
-Times and Dates
+* Times and Dates
 
-Algorithms and Collection Data Types
+* Algorithms and Collection Data Types
 
-File Formats, Encodings, and Data Persistence
+* File Formats, Encodings, and Data Persistence
 
-File, Directory, and Process Handling
+* File, Directory, and Process Handling
 
-Networking and Internet Programming
+* Networking and Internet Programming
 
-XML
+* XML
 
-Other Modules
+* Other Modules
 
 
 
 ### Object-Oriented Programming
 
-The Object-Oriented Approach
+* The Object-Oriented Approach
 
-Object-Oriented Concepts and Terminology
+* Object-Oriented Concepts and Terminology
 
-Custom Classes
+* Custom Classes
 
-Attributes and Methods
+* Attributes and Methods
 
-Inheritance and Polymorphism
+* Inheritance and Polymorphism
 
-Using Properties to Control Attribute Access
+* Using Properties to Control Attribute Access
 
-Creating Complete Fully Integrated Data Types
+* Creating Complete Fully Integrated Data Types
 
-Custom Collection Classes
+* Custom Collection Classes
 
-Creating Classes That Aggregate Collections
+* Creating Classes That Aggregate Collections
 
-Creating Collection Classes Using Aggregation
+* Creating Collection Classes Using Aggregation
 
-Creating Collection Classes Using Inheritance
+* Creating Collection Classes Using Inheritance
 
 
 
 ### File Handling
 
-Writing and Reading Binary Data
+* Writing and Reading Binary Data
 
-Pickles with Optional Compression
+* Pickles with Optional Compression
 
-Raw Binary Data with Optional Compression
+* Raw Binary Data with Optional Compression
 
-Writing and Parsing Text Files
+* Writing and Parsing Text Files
 
-Writing Text
+* Writing Text
 
-Parsing Text
+* Parsing Text
 
-Parsing Text Using Regular Expressions
+* Parsing Text Using Regular Expressions
 
-Writing and Parsing XML Files
+* Writing and Parsing XML Files
 
-Element Trees
+* Element Trees
 
-DOM (Document Object Model)
+* DOM (Document Object Model)
 
-Manually Writing XML
+* Manually Writing XML
 
-Parsing XML with SAX (Simple API for XML)
+* Parsing XML with SAX (Simple API for XML)
 
-Random Access Binary Files
+* Random Access Binary Files
 
 
 
 ### Advanced Programming Techniques
 
-Further Procedural Programming
+* Further Procedural Programming
 
-Branching Using Dictionaries
+* Branching Using Dictionaries
 
-Generator Expressions and Functions
+* Generator Expressions and Functions
 
-Dynamic Code Execution and Dynamic Imports
+* Dynamic Code Execution and Dynamic Imports
 
-Local and Recursive Functions
+* Local and Recursive Functions
 
-Function and Method Decorators
+* Function and Method Decorators
 
-Function Annotations
+* Function Annotations
 
-Further Object-Oriented Programming
+* Further Object-Oriented Programming
 
-Controlling Attribute Access
+* Controlling Attribute Access
 
-Functors
+* Functors
 
-Context Managers
+* Context Managers
 
-Descriptors
+* Descriptors
 
-Class Decorators
+* Class Decorators
 
-Abstract Base Classes
+* Abstract Base Classes
 
-Multiple Inheritance
+* Multiple Inheritance
 
-Metaclasses
+* Metaclasses
 
-Functional-Style Programming
+* Functional-Style Programming
 
-Partial Function Application
+* Partial Function Application
 
-Coroutines
+* Coroutines
 
 
 
 ### Debugging, Testing, and Profiling
 
-Debugging
+* Debugging
 
-Dealing with Syntax Errors
+* Dealing with Syntax Errors
 
-Dealing with Runtime Errors
+* Dealing with Runtime Errors
 
-Scientific Debugging
+* Scientific Debugging
 
-Unit Testing
+* Unit Testing
 
-Profiling
+* Profiling
 
 
 ### Processes and Threading
 
-Using the Multiprocessing Module
+* Using the Multiprocessing Module
 
-Using the Threading Module
+* Using the Threading Module
 
 
 
 ### Networking
 
-Creating a TCP Client
+* Creating a TCP Client
 
-Creating a TCP Server
+* Creating a TCP Server
 
 
-### Database Programming
+* ### Database Programming
 
-DBM Databases
+* DBM Databases
 
-SQL Databases
+* SQL Databases
 
 
 
 ### Regular Expressions
 
-Python’s Regular Expression Language
+* Python’s Regular Expression Language
 
-Characters and Character Classes
+* Characters and Character Classes
 
-Quantifiers
+* Quantifiers
 
-Grouping and Capturing
+* Grouping and Capturing
 
-Assertions and Flags
+* Assertions and Flags
 
-The Regular Expression Module
+* The Regular Expression Module
 
 
 ### Introduction to Parsing
 
-BNF Syntax and Parsing Terminology
+* BNF Syntax and Parsing Terminology
 
-Writing Handcrafted Parsers
+* Writing Handcrafted Parsers
 
-Simple Key–Value Data Parsing
+* Simple Key–Value Data Parsing
 
-Playlist Data Parsing
+* Playlist Data Parsing
 
-Parsing the Blocks Domain-Specific Language
+* Parsing the Blocks Domain-Specific Language
 
-Pythonic Parsing with PyParsing
+* Pythonic Parsing with PyParsing
 
-A Quick Introduction to PyParsing
+* A Quick Introduction to PyParsing
 
-Simple Key–Value Data Parsing
+* Simple Key–Value Data Parsing
 
-Playlist Data Parsing
+* Playlist Data Parsing
 
-Parsing the Blocks Domain-Specific Language
+* Parsing the Blocks Domain-Specific Language
 
-Parsing First-Order Logic
+* Parsing First-Order Logic
 
-Lex/Yacc-Style Parsing with PLY
+* Lex/Yacc-Style Parsing with PLY
 
-Simple Key–Value Data Parsing
+* Simple Key–Value Data Parsing
 
-Playlist Data Parsing
+* Playlist Data Parsing
 
-Parsing the Blocks Domain-Specific Language
+* Parsing the Blocks Domain-Specific Language
 
-Parsing First-Order Logic
+* Parsing First-Order Logic
 
 
