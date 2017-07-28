@@ -1,4 +1,4 @@
-* ### 1. Exploring and Transforming Data
+### 1. Exploring and Transforming Data
 * TensorFlow's main data structure - tensors
 * Tensor properties - ranks, shapes, and types
 * Tensor rank
@@ -40,7 +40,7 @@
 * Loading and processing the images
 * Reading from the standard TensorFlow format
 
-* ### 2. Clustering
+### 2. Clustering
 * Learning from data - unsupervised learning
 * Clustering
 * k-means
@@ -77,7 +77,7 @@
 * Stop condition
 * Results description
 
-* ### 3. Linear Regression
+### 3. Linear Regression
 * Univariate linear modelling function
 * Sample data generation
 * Determination of the cost function
@@ -104,7 +104,7 @@
 * Loss function description and Optimizer loop
 * Stop condition
 
-* ### 4. Logistic Regression
+### 4. Logistic Regression
 * Problem description
 * Logistic function predecessor - the logit functions
 * Bernoulli distribution
@@ -138,7 +138,7 @@
 * Dataset description
 * Model architecture
 
-* ### 5. Simple FeedForward Neural Networks
+### 5. Simple FeedForward Neural Networks
 * Preliminary concepts
 * Artificial neurons
 * Original example - the Perceptron
@@ -174,7 +174,7 @@
 * Loss function optimizer
 * Convergence test
 
-* ### 6. Convolutional Neural Networks
+### 6. Convolutional Neural Networks
 * Origin of convolutional neural networks
 * Getting started with convolution
 * Continuous convolution
@@ -214,7 +214,7 @@
 * Training and accuracy tests
 * Results description
 
-* ### 7. Recurrent Neural Networks and LSTM
+### 7. Recurrent Neural Networks and LSTM
 * Recurrent neural networks
 * Exploding and vanishing gradients
 * LSTM neural networks
@@ -253,7 +253,7 @@
 * Loss function description
 * Stop condition
 
-* ### 8. Deep Neural Networks
+### 8. Deep Neural Networks
 * Deep neural network definition
 * Deep network architectures through time
 * LeNet 5
