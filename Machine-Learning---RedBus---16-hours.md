@@ -1,6 +1,7 @@
 ### Python Refresher (Optional 2 hours)
 ### Understanding NumPY ( 2 hours )
-### Data cleaning, wrangling with Pandas ( 4 hours )
+### Data cleaning, wrangling with Pandas ( 3 hours )
+### Visualization with matplotlib ( 1 hour )
 ### Introducing machine learning with scikit-learn (1 hour)
 ### Linear Regression & Logistic Regression ( 3 hours )
 ### Hyper-parameters, model validation & Featurization ( 2 hours )
