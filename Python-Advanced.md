@@ -17,6 +17,7 @@
 * JSON Parsers
 * PDF Parsers
 * Regular Expressions
+* TextFSM
 
 ### Data Analysis & Plotting
 * NumPY
@@ -27,6 +28,7 @@
 ### Data Modelings
 * YANG
 * OpenConfig
+* YDK
 
 ### Testing
 * Locust
