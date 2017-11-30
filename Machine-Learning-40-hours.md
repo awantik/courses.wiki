@@ -3,7 +3,7 @@
 * Reshaping of Arrays
 * Array Concatenation and Splitting
 * UFuncs
-* Aggregations: Min, Max, and Everything in Between
+* Aggregations: min, max, any, all
 * Broadcasting
 * Comparisons, Masks, and Boolean Logic
 * Comparison Operators as ufuncs
