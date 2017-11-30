@@ -17,7 +17,9 @@
 * Merge, join, append
 * Dataframe creation from different sources - csv, json, database
 * Handling Missing data
-* Operations
+* Operations - groupby, map, join, merge
+* Pandas string operations
+* Time-series 
 * Doing data analysis using Pandas
 * Exercise : Analyzing titanic accident data
 
