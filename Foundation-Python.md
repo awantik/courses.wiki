@@ -338,12 +338,18 @@
 * Network monitoring using Graphviz
 * Flow based monitoring
 
-* ### The Python Automation Framework - Ansible Basics
+### The Python Automation Framework - Ansible Basics
 * Introduction to Ansible 
 * Loops & Templates
 * Vaults
 * Playbooks
 
-* ### Web scraping using Python
+### Web scraping using Python
 * BeautifulSoup
 * XPath
+
+### Understanding imp packages
+* os
+* sys
+* shutil
+* asyncio
