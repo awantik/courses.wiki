@@ -291,38 +291,59 @@
 * The Regular Expression Module
 
 
-### Introduction to Parsing
+###  Deploying Python Applications
+Deployability
+Factors affecting Deployability
+Tiers of software deployment architecture
+Software deployment in Python
+Packaging Python code
+Pip
+Virtualenv
+Virtualenv and pip
+Relocatable virtual environments
+PyPI
+Packaging and submission of an application
+The init.py files
+The setup.py file
+Installing the package
+Submitting the package to PyPI
 
-* BNF Syntax and Parsing Terminology
+### The power of "print"
+Analysis and rewrite
+Timing and optimizing the code
+Simple debugging tricks and techniques
+Skipping blocks of code
+Stopping execution
+External dependencies—using wrappers
+Replacing functions with their return value/data (Mocking)
+Saving to / loading data from files as cache
+Saving to / loading data from memory as cache
+Returning random/mock data
+Generating random patient data
+Logging as a debugging technique
+Simple application logging
+Advanced logging—logger objects
+A debugging session with pdb
+Pdb++
 
-* Writing Handcrafted Parsers
+### Threading in Python
+Single threaded process
+Multithreading using Python
+Threading Synchronization
 
-* Simple Key–Value Data Parsing
+### Networking using Python
+Security using Scapy
+Access List
+syslog search
+Network monitoring using Graphviz
+Flow based monitoring
 
-* Playlist Data Parsing
+### The Python Automation Framework - Ansible Basics
+Introduction to Ansible 
+Loops & Templates
+Vaults
+Playbooks
 
-* Parsing the Blocks Domain-Specific Language
-
-* Pythonic Parsing with PyParsing
-
-* A Quick Introduction to PyParsing
-
-* Simple Key–Value Data Parsing
-
-* Playlist Data Parsing
-
-* Parsing the Blocks Domain-Specific Language
-
-* Parsing First-Order Logic
-
-* Lex/Yacc-Style Parsing with PLY
-
-* Simple Key–Value Data Parsing
-
-* Playlist Data Parsing
-
-* Parsing the Blocks Domain-Specific Language
-
-* Parsing First-Order Logic
-
-
+### Web scraping using Python
+BeautifulSoup
+XPath
