@@ -1,119 +1,195 @@
-### 1.Introduction to NumPy
-* Basics & creation
-* Reshaping of Arrays
-* Array Concatenation and Splitting
-* UFuncs
-* Aggregations: min, max, any, all
-* Broadcasting
-* Comparisons, Masks, and Boolean Logic
-* Comparison Operators as ufuncs
-* Working with Boolean Arrays
-* Boolean Arrays as Masks
+Black Box Introduction to Machine Learning
+What is not Machine Learning
+What is Machine Learning
+Types of ML - Supervised, Unsupervised
+Supervised - Classification, Regression
+Unsupervised - Clustering, Association
+Machine Learning Pipeline 
 
-### 2. Data Manipulation with Pandas
-* Series & Dataframe
-* Access - loc, iloc, iat, at
-* Filter
-* Merge, join, append
-* Dataframe creation from different sources - csv, json, database
-* Handling Missing data
-* Operations - groupby, map, join, merge
-* Pandas string operations
-* Time-series 
-* Doing data analysis using Pandas
-* Exercise : Analyzing titanic accident data
+Essential NumPy
+Introduction to NumPy
+Creation 
+Access
+Stacking and Splitting
+Methods
+Broadcasting
 
-### 3. Visualization with Matplotlib
-* Basics
-* plot
-* scatter
-* bar
-* histogram
-* legends
-* subplots
-* ticks
+Pandas for Machine Learning
+Introduction to Pandas
+Understanding Series & DataFrames
+Loading CSV,JSON
+Connecting databases
+Descriptive Statistics
+Accessing subsets of data - Rows, Columns, Filters
+Handling Missing Data
+Dropping rows & columns
+Handling Duplicates
+Function Application - map, apply, groupby, rolling, str
+Merge, Join & Concatenate
+Pivot-tables
+Normalizing JSON
+Application - EDA on Employee data, sales data
 
-### 4. Machine Learning
-* What Is Machine Learning?
-* Categories of Machine Learning
-* Supervised Machine Learning
-* Unsupervised Machine Learning
-* Examples of products using machine learning
+Understanding Visualization
+Introduction to matplotlib, plotly, bokeh, tablue
+Basic Plotting
+Title, Labels, Legends, Grid, colormap, xticks, yticks
+Color, linewidth
+Sub Plotting
+Scatterplot
+Histogram
+Bar Graphs
+Plotting distributions
+Plotting 3D data
 
-### 5. Introducing Scikit-Learn
-* Data Representation in Scikit-Learn
-* Understanding well known inbuilt datasets
-* Feature data, Target data, Dependent variable
+Linear Models for Classification & Regression
+Simple Linear Regression using Ordinary Least Squares
+Gradient Descent Algorithm
+Regularized Regression Methods - Ridge, Lasso, ElasticNet
+Logistic Regression for Classification
+OnLine Learning Methods - Stochastic Gradient Descent & Passive Aggrasive
+Robust Regression - Dealing with outliers & Model errors
+Polynomial Regression
+Bias-Variance Tradeoff
+Application - House Price, Cancer Prediction, Insurance Prediction
 
-### 6. Hyperparameters and Model Validation
-* Thinking About Model Validation
-* Cross Validation
-* Selecting the Best Model
-* Learning Curves
-* Grid Search
-* Validation
+Preprocessing for Machine Learning
+Introduction to Preprocessing
+StandardScaler
+MinMaxScaler
+RobustScaler
+Normalization
+Binarization
+Encoding Categorical (Ordinal & Nominal) Features
+Imputation
+Polynomial Features
+Custom Transformer
+Text Processing
+CountVectorizer
+TfIdf
+HashingVectorizer
+Image using skimage
 
-### 7. Feature Engineering
-* Featurization
-* Categorical Features
-* Text Features
-* Image Features
-* Derived Features
-* Imputation of Missing Data
-* Feature Pipelines - Transformer & Estimator
-* Principle Component Analysis
+Decision Trees
+Introduction to Decision Trees
+The Decision Tree Algorithms
+Decision Tree for Classification
+Decision Tree for Regression
+Advantages & Limitations of Decision Trees
+Application - Clothe Prediction
 
-### 8. Linear Regression
-* Lasso & Ridge Regression
-* Elastic Net
-* Using House Price Prediction
-* Simple Linear Regression
-* Polynomial Linear Regression
-* Cost Function of Linear Regression
-* Understaning linear regression using matrix
+Naive Bayes
+Introduction Bayes' Theorm
+Naive Bayes Classifier
+Gaussian Naive Bayes
+Multinomial Naive Bayes
+Burnolis' Naive Bayes
+Naive Bayes for out-of-core
+Application - Text Classification 
 
-### 9. Logistic Regression
-* Using Iris datset to understand logistic regression
-* Concept of linearly separable data
-* Cost Function & Mathematical Foundation
+Composite Estimators using Pipelines & FeatureUnions
+Introduction to Composite Estimators
+Pipelines
+TransformedTargetRegressor
+FeatureUnions
+ColumnTransformer
+GridSearch on pipeline
+Application - Author classification
 
-### 10. Naive Bayes Classification
-* Bayesian Classification
-* Gaussian Naive Bayes
-* Multinomial Naive Bayes
-* When to Use Naive Bayes
-* Application : Identify category from text
+Model Selection & Evaluation
+Cross Validation
+Hyperparameter Tuning
+Model Evaluation
+Model Persistance
+Validation Curves
+Learning Curves
 
-### 11. Nearest Neighbours
-* Unsupervised Nearest Neighbour
-* Nearest Neighbor Classification
-* Nearest Neighbor regression 
+Feature Selection & Dimensionality Reduction
+Introduction to Feature Selection
+VarianceThreshold
+Chi-squared stats
+ANOVA using f_classif
+Univariate Linear Regression Tests using f_regression
+F-score vs Mutual Information
+Mutual Information for discrete value
+Mutual Information for continues value
+SelectKBest
+SelectPercentile
+SelectFromModel
+Recursive Feature Elemination
+PCA
+SVD
+Application - Credit Risk Prediction
 
-### 12. Decision Trees, Random Forests & Ensemble Methods
-* Understaning Decision trees
-* Printing tree
-* Motivating Random Forests: Decision Trees
-* Ensembles of Estimators: Random Forests
-* Random Forest Regression
-* Application: Random Forest for Classifying Digits
-* Other Boosting techniques - AdaBoost, Gradient Tree Boosting
+Nearest Neighbors
+Fundamentals of Nearest Neighbor Algorithm
+Unspervised Nearest Neighbors
+Nearest Neighbors for Classification
+Nearest Neighbors for Regression
+Nearest Centroid Classifier
+Application - 
 
-### 13. k-Means Clustering
-* Introducing k-Means
-* Understanding cost function for unsupervised algorithms
-* Elbow rule to decide number of clusters
-* Application : Image compression
-* Application : Detection of number of characters in arabic
+Clustering Techniques
+Introduction to Unsupervised Learning
+Clustering
+Similarity or Distance Calculation
+Clustering as an Optimization Function
+Types of Clustering Methods
+Partitioning Clustering - KMeans & Meanshift
+Hierarchial Clustering - Agglomerative
+Density Based Clustering - DBSCAN
+Measuring Performance of Clusters
+Comparing all clustering methods
+Application - Grouping similar customers
 
-### 14. Building Recommender Systems
-* Extracting the nearest neighbors
-* Building a K-Nearest Neighbors classifier
-* Computing similarity scores
-* Finding similar users using collaborative filtering
-* Building a movie recommendation system
+Anomaly Detection
+What are Outliers ?
+Statistical Methods for Univariate Data
+Using Gaussian Mixture Models
+Fitting an elliptic envelope
+Isolation Forest
+Local Outlier Factor
+Using clustering method like DBSCAN
 
-### 15. Projects
-* predicting which employee will exit company
-* predicting which lead will result into potential sales
-* Identifying which part of machine will go wrong using service request
-* who among all account holders are likely to take term policy
+Support Vector Machines
+Introduction to Support Vector Machines
+Maximal Margin Classifier
+Soft Margin Classifier
+SVM Algorithm for Classification
+SVM for Regression
+Hyper-parameters in SVM
+Application - Face recognition
+
+Dealing with Imbalanced Classes
+What are imbalanced classes & their impact ?
+OverSampling
+UnderSampling
+Connecting Sampler to pipelines
+Making classification algorithm aware of Imbalance
+Anomaly Detection
+Application - Fraud detection
+
+Ensemble Methods
+Introduction to Ensemble Methods
+RandomForest
+AdaBoost
+GradientBoostingTree
+VotingClassifier
+Application - Malicious data detection
+
+Recommendation Engine
+Understanding distance vector calculation - cosine, euclidean, manhatten
+Types of Recommendation Engines
+Recommendation based on similarity
+Application - Grouping videos based on description
+
+Projects
+Credit Risk Prediction
+Insurance Amount Prediction
+Face Generation
+Text Classification
+Network Spam detection
+Horror Novel author Prediction
+Cloth Type Prediction
+Employee Attrition Prediction
+   
